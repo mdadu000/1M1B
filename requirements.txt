@@ -1,0 +1,9 @@
+qiskit>=2,<3
+qiskit-aer
+scikit-learn
+numpy
+scipy
+matplotlib
+pytest
+
+

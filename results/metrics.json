@@ -1,0 +1,292 @@
+{
+  "seed": 42,
+  "environment": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "aer": "0.18.4",
+    "scikit_learn": "1.10.0"
+  },
+  "datasets": {
+    "moons": {
+      "train_size": 90,
+      "test_size": 30,
+      "qubits": 2,
+      "bandwidth": 0.6,
+      "kernel_target_alignment": 0.09141022234453654,
+      "same_point_overlap": 0.9999999999999991,
+      "first_pair_overlap": 0.8932026517094841,
+      "first_pair_direct_fidelity": 0.8932026517094837,
+      "models": [
+        {
+          "model": "Classical linear",
+          "accuracy": 0.9333333333333333,
+          "balanced_accuracy": 0.9333333333333333,
+          "train_seconds": 0.0017,
+          "predict_seconds": 0.0018,
+          "confusion_matrix": [
+            [
+              13,
+              2
+            ],
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "model": "Classical rbf",
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "train_seconds": 0.0011,
+          "predict_seconds": 0.0014,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "model": "QSVC (exact fidelity)",
+          "accuracy": 0.9666666666666667,
+          "balanced_accuracy": 0.9666666666666667,
+          "train_seconds": 0.0009,
+          "predict_seconds": 0.0013,
+          "confusion_matrix": [
+            [
+              14,
+              1
+            ],
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "model": "VQC (exact parity)",
+          "accuracy": 0.5666666666666667,
+          "balanced_accuracy": 0.5666666666666667,
+          "train_seconds": 0.3913,
+          "predict_seconds": 0.0027,
+          "confusion_matrix": [
+            [
+              9,
+              6
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        }
+      ],
+      "vqc_initial_loss": 0.8644992211761648,
+      "vqc_best_loss": 0.6873963418278741,
+      "vqc_evaluations": 150
+    },
+    "circles": {
+      "train_size": 90,
+      "test_size": 30,
+      "qubits": 2,
+      "bandwidth": 0.6,
+      "kernel_target_alignment": 0.132628936631272,
+      "same_point_overlap": 0.9999999999999984,
+      "first_pair_overlap": 0.6801421173306477,
+      "first_pair_direct_fidelity": 0.6801421173306478,
+      "models": [
+        {
+          "model": "Classical linear",
+          "accuracy": 0.5333333333333333,
+          "balanced_accuracy": 0.5333333333333333,
+          "train_seconds": 0.0019,
+          "predict_seconds": 0.0018,
+          "confusion_matrix": [
+            [
+              7,
+              8
+            ],
+            [
+              6,
+              9
+            ]
+          ]
+        },
+        {
+          "model": "Classical rbf",
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "train_seconds": 0.0009,
+          "predict_seconds": 0.0015,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "model": "QSVC (exact fidelity)",
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.9,
+          "train_seconds": 0.0012,
+          "predict_seconds": 0.0015,
+          "confusion_matrix": [
+            [
+              13,
+              2
+            ],
+            [
+              1,
+              14
+            ]
+          ]
+        },
+        {
+          "model": "VQC (exact parity)",
+          "accuracy": 0.6333333333333333,
+          "balanced_accuracy": 0.6333333333333333,
+          "train_seconds": 0.416,
+          "predict_seconds": 0.0025,
+          "confusion_matrix": [
+            [
+              5,
+              10
+            ],
+            [
+              1,
+              14
+            ]
+          ]
+        }
+      ],
+      "vqc_initial_loss": 0.9780878779025431,
+      "vqc_best_loss": 0.5187094516399071,
+      "vqc_evaluations": 150
+    },
+    "wine": {
+      "train_size": 97,
+      "test_size": 33,
+      "qubits": 4,
+      "bandwidth": 0.6,
+      "kernel_target_alignment": 0.11463631796511022,
+      "same_point_overlap": 0.9999999999999978,
+      "first_pair_overlap": 0.0713086549241539,
+      "first_pair_direct_fidelity": 0.07130865492415393,
+      "models": [
+        {
+          "model": "Classical linear",
+          "accuracy": 0.9393939393939394,
+          "balanced_accuracy": 0.9444444444444444,
+          "train_seconds": 0.0017,
+          "predict_seconds": 0.0019,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              2,
+              16
+            ]
+          ]
+        },
+        {
+          "model": "Classical rbf",
+          "accuracy": 0.9393939393939394,
+          "balanced_accuracy": 0.9444444444444444,
+          "train_seconds": 0.0012,
+          "predict_seconds": 0.0017,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              2,
+              16
+            ]
+          ]
+        },
+        {
+          "model": "QSVC (exact fidelity)",
+          "accuracy": 0.8484848484848485,
+          "balanced_accuracy": 0.8444444444444444,
+          "train_seconds": 0.0015,
+          "predict_seconds": 0.0023,
+          "confusion_matrix": [
+            [
+              12,
+              3
+            ],
+            [
+              2,
+              16
+            ]
+          ]
+        },
+        {
+          "model": "VQC (exact parity)",
+          "accuracy": 0.5757575757575758,
+          "balanced_accuracy": 0.5888888888888888,
+          "train_seconds": 0.625,
+          "predict_seconds": 0.0036,
+          "confusion_matrix": [
+            [
+              11,
+              4
+            ],
+            [
+              10,
+              8
+            ]
+          ]
+        },
+        {
+          "model": "Projected Pauli RBF",
+          "accuracy": 0.7272727272727273,
+          "balanced_accuracy": 0.7388888888888889,
+          "train_seconds": 0.0474,
+          "predict_seconds": 0.0026,
+          "confusion_matrix": [
+            [
+              13,
+              2
+            ],
+            [
+              7,
+              11
+            ]
+          ]
+        }
+      ],
+      "vqc_initial_loss": 0.7508369971666062,
+      "vqc_best_loss": 0.5875709704162613,
+      "vqc_evaluations": 150
+    }
+  },
+  "noise": {
+    "train_size": 16,
+    "test_size": 8,
+    "shots_per_pair": 512,
+    "cx_depolarizing": 0.015,
+    "readout_flip": 0.03,
+    "mean_noisy_diagonal": 0.86572265625,
+    "mean_normalized_diagonal": 1.0,
+    "ideal_accuracy": 0.75,
+    "noisy_accuracy": 0.75,
+    "normalized_accuracy": 0.875,
+    "kernel_rmse": 0.06620024069903287,
+    "runtime_seconds": 1.336,
+    "note": "Small subset; shot noise can produce non-PSD kernels, and diagonal normalization is not guaranteed to improve accuracy."
+  }
+}
